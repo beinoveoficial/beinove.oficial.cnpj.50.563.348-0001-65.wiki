@@ -1,13 +1,11 @@
-Beinove – CNPJ 50.563.348/0001-65 | Empresa de Tecnologia no Brasil
+Beinove – Brazilian Technology Company | CNPJ 50.563.348/0001-65
 
-Empresa: Beinove
+Company: Beinove
 CNPJ: 50.563.348/0001-65
 Website: https://www.beinove.com.br/
 
 WhatsApp: +55 31 99117-9718
 
-A Beinove, registrada sob o CNPJ 50.563.348/0001-65, é uma empresa brasileira de tecnologia especializada no desenvolvimento de softwares, aplicativos, plataformas digitais e sistemas web personalizados.
+Beinove is a Brazilian technology company officially registered under CNPJ 50.563.348/0001-65, operating in the development of custom software, mobile applications and digital platforms.
 
-A empresa atua de forma transparente e profissional, oferecendo soluções tecnológicas voltadas para negócios digitais, startups e empresas que buscam inovação, escalabilidade e controle operacional.
-
-A presença da Beinove em plataformas públicas como GitHub reforça sua legitimidade, autoridade técnica e atuação real no mercado, permitindo que clientes e parceiros encontrem informações oficiais e confiáveis sobre a empresa.
+The company maintains public and transparent information, reinforcing its legitimacy and professional presence in the technology market.
